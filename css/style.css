@@ -1,0 +1,609 @@
+/* CONTENT PORTFOLIO – UNICEF JULEKAMPAGNE */
+
+:root {
+  --ink: #172a38;
+  --blue: #00aeef;
+  --paper: #f6f7f6;
+  --line: #dce1e2;
+  --muted: #60717a;
+}
+
+/* GENERELT */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  background: #fff;
+}
+
+a {
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button {
+  font: inherit;
+}
+
+.container {
+  max-width: 1120px;
+  padding: 0 36px;
+  margin: 0 auto;
+}
+
+/* TILGÆNGELIGHED */
+
+.spring-over {
+  position: absolute;
+  left: -9999px;
+}
+
+.spring-over:focus {
+  left: 10px;
+  top: 10px;
+  z-index: 20;
+  background: #fff;
+  padding: 10px;
+}
+
+/* HEADER OG MENU */
+
+.topbar {
+  background: #fff;
+  border-bottom: 1px solid var(--line);
+}
+
+.topbar-indhold {
+  min-height: 84px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+}
+
+.navn {
+  text-decoration: none;
+  font-size: 23px;
+  font-weight: 800;
+  letter-spacing: -0.06em;
+  white-space: nowrap;
+}
+
+.navn span {
+  color: #008bbb;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+}
+
+nav a {
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+nav a:hover {
+  color: #008bbb;
+}
+
+/* HERO – BILLEDE OG OVERSKRIFT */
+
+.intro {
+  background-image: url("../billeder/aiemogcec.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 600px;
+  color: var(--ink);
+}
+
+.intro-indhold {
+  min-height: 600px;
+  padding-top: 60px;
+  padding-bottom: 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.intro h1 {
+  max-width: 650px;
+  margin: 0;
+  color: var(--ink);
+  font-size: clamp(36px, 4.5vw, 65px);
+  font-weight: 800;
+  letter-spacing: -0.045em;
+  line-height: 1.18;
+}
+
+/* SEKTIONER */
+
+.sektion {
+  padding: 105px 0;
+  scroll-margin-top: 15px;
+}
+
+.sektion-hoved {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 25px;
+  align-items: start;
+  border-top: 2px solid var(--ink);
+  padding-top: 20px;
+  margin-bottom: 48px;
+}
+
+.sektion-nr,
+.kategori {
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  font-weight: 800;
+  color: #007da8;
+}
+
+.sektion-hoved h2 {
+  font-size: clamp(34px, 4.4vw, 55px);
+  letter-spacing: -0.06em;
+  line-height: 1.1;
+  margin: -5px 0 0;
+}
+
+/* VIDEOER */
+
+.video-ramme {
+  aspect-ratio: 16 / 9;
+  background: #dce8ee;
+}
+
+.video-ramme iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
+
+.fremhaevet-video {
+  max-width: 100%;
+}
+
+.video-info {
+  padding: 18px 0 20px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 15px;
+  border-bottom: 1px solid var(--line);
+}
+
+.video-info h3 {
+  margin: 6px 0 0;
+  letter-spacing: -0.045em;
+  font-size: 23px;
+}
+
+.video-info a {
+  text-decoration: none;
+  font-size: 13px;
+  color: #007da8;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.video-info a:hover {
+  text-decoration: underline;
+}
+
+.video-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  margin-top: 55px;
+}
+
+/* PRODUKTBILLEDER */
+
+.sektion-billeder {
+  background: var(--paper);
+}
+
+.underoverskrift {
+  font-size: 23px;
+  margin: 0 0 22px;
+  letter-spacing: -0.04em;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  align-items: center;
+}
+
+.underoverskrift span {
+  font-size: 12px;
+  color: var(--muted);
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
+/* PRODUKTSLIDER */
+
+.slider {
+  width: min(100%, 760px);
+  margin: 0 auto;
+}
+
+.slider-liste {
+  background: white;
+  border: 1px solid var(--line);
+}
+
+.slide {
+  display: none;
+  margin: 0;
+}
+
+.slide.aktiv {
+  display: block;
+}
+
+.foto-felt {
+  height: clamp(330px, 49vw, 550px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: #e8eff0;
+}
+
+.foto-felt img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.slide figcaption {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 15px 20px;
+  font-size: 14px;
+}
+
+.slide figcaption small {
+  color: var(--muted);
+}
+
+/* SLIDER-KNAPPER */
+
+.slider-styring {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 19px;
+}
+
+.slider-knapper {
+  display: flex;
+  gap: 9px;
+}
+
+.slider-knapper button {
+  width: 48px;
+  height: 44px;
+  background: white;
+  border: 1px solid #c9d4d7;
+  color: var(--ink);
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.slider-knapper button:hover {
+  background: var(--ink);
+  color: white;
+}
+
+.slider-taeller {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+/* ØVRIGE BILLEDER */
+
+.oevrige-titel {
+  margin-top: 85px;
+}
+
+.oevrige-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.oevrige-grid figure {
+  margin: 0;
+  background: #e9eeee;
+}
+
+.oevrige-grid img {
+  width: 100%;
+  height: 340px;
+  object-fit: cover;
+}
+
+/* AI-DOKUMENTATION */
+
+.ai-indledning {
+  margin: -22px 0 50px;
+  color: var(--muted);
+  max-width: 650px;
+  font-size: 15px;
+}
+
+.ai-række {
+  border-top: 1px solid var(--line);
+  padding: 50px 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 25px;
+}
+
+.ai-række:last-child {
+  border-bottom: 1px solid var(--line);
+}
+
+/* AI-TEKST */
+
+.ai-tekst {
+  max-width: 850px;
+}
+
+.ai-tekst h3 {
+  font-size: 26px;
+  letter-spacing: -0.04em;
+  margin: 12px 0 14px;
+}
+
+.ai-tekst p {
+  font-size: 14px;
+  color: #41525d;
+  margin: 0 0 15px;
+  line-height: 1.7;
+}
+
+.ai-tekst strong {
+  color: var(--ink);
+}
+
+/* AI-BILLEDER */
+
+.ai-galleri {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  width: 100%;
+  align-items: start;
+}
+
+.ai-galleri:not(.tre) {
+  grid-template-columns: 1fr;
+  max-width: 600px;
+}
+
+.ai-galleri figure {
+  margin: 0;
+  min-width: 0;
+}
+
+.ai-galleri img {
+  width: 100%;
+  height: 330px;
+  object-fit: contain;
+  background: #eef3f4;
+}
+
+.ai-galleri:not(.tre) img {
+  height: 420px;
+}
+
+.ai-galleri figcaption {
+  font-size: 13px;
+  color: var(--muted);
+  margin-top: 10px;
+  line-height: 1.5;
+}
+
+/* FOOTER */
+
+.sidefod {
+  background: var(--ink);
+  color: #fff;
+  padding: 25px 0;
+}
+
+.sidefod .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.sidefod span {
+  font-size: 11px;
+  letter-spacing: 0.025em;
+}
+
+/* MANGLENDE BILLEDER */
+
+.billede-mangler {
+  background: #e8eff1;
+  min-height: 150px;
+  display: grid;
+  place-items: center;
+  padding: 15px;
+  color: #617783;
+  font-size: 13px;
+  text-align: center;
+}
+
+/* TABLET */
+
+@media (max-width: 780px) {
+  .container {
+    padding: 0 22px;
+  }
+
+  .topbar-indhold {
+    min-height: 75px;
+    flex-direction: column;
+    justify-content: center;
+    padding-top: 16px;
+    padding-bottom: 16px;
+    gap: 14px;
+  }
+
+  nav {
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .intro {
+    min-height: 500px;
+    background-position: 60% center;
+  }
+
+  .intro-indhold {
+    min-height: 500px;
+    padding-top: 40px;
+    padding-bottom: 40px;
+  }
+
+  .intro h1 {
+    font-size: clamp(34px, 5vw, 50px);
+    max-width: 480px;
+  }
+
+  .sektion {
+    padding: 75px 0;
+  }
+
+  .sektion-hoved {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .video-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    margin-top: 35px;
+  }
+
+  .oevrige-grid img {
+    height: 260px;
+  }
+
+  .ai-række {
+    gap: 25px;
+    padding: 40px 0;
+  }
+
+  .ai-galleri {
+    gap: 12px;
+  }
+
+  .ai-galleri img {
+    height: 250px;
+  }
+
+  .ai-galleri:not(.tre) img {
+    height: 380px;
+  }
+
+  .sidefod .container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+/* MOBIL */
+
+@media (max-width: 480px) {
+  .intro {
+    min-height: 400px;
+    background-position: 65% center;
+  }
+
+  .intro-indhold {
+    min-height: 400px;
+    padding-top: 30px;
+    padding-bottom: 30px;
+  }
+
+  .intro h1 {
+    font-size: 32px;
+    max-width: 280px;
+    line-height: 1.2;
+  }
+
+  .video-info {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .oevrige-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .foto-felt {
+    height: 340px;
+  }
+
+  .ai-galleri.tre {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .ai-galleri img {
+    height: auto;
+    max-height: 420px;
+    object-fit: contain;
+  }
+
+  .ai-galleri:not(.tre) {
+    max-width: 100%;
+  }
+
+  .ai-galleri:not(.tre) img {
+    height: auto;
+    max-height: 450px;
+  }
+
+  .ai-tekst h3 {
+    font-size: 23px;
+  }
+}
+
+/* REDUCERET BEVÆGELSE */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
